@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    background-color: #262626;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #a855f7; /* Roxo moderno */
+    font-size: 24px;
+}
+
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #404040;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+
+input[type="text"]:focus {
+    border-color: #a855f7;
+}
+
+
+button {
+    background-color: #a855f7;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+
+button:hover {
+    background-color: #9333ea;
+}
+
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+li {
+    background-color: #1f1f1f;
+    padding: 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #333;
+    animation: fadeIn 0.3s ease;
+}
+
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #a855f7; /* Muda a cor do "check" para roxo */
+}
+
+
+span {
+    font-size: 16px;
+    word-break: break-all; /* Evita que textos longos quebrem o layout */
+    transition: all 0.3s ease;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
