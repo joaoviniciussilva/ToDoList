@@ -30,7 +30,7 @@ body {
 h1 {
     text-align: center;
     margin-bottom: 24px;
-    color: #a855f7; /* Roxo moderno */
+    color: #a855f7; 
     font-size: 24px;
 }
 
@@ -100,13 +100,13 @@ input[type="checkbox"] {
     width: 18px;
     height: 18px;
     cursor: pointer;
-    accent-color: #a855f7; /* Muda a cor do "check" para roxo */
+    accent-color: #a855f7; 
 }
 
 
 span {
     font-size: 16px;
-    word-break: break-all; /* Evita que textos longos quebrem o layout */
+    word-break: break-all; 
     transition: all 0.3s ease;
 }
 

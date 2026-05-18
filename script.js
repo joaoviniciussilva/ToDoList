@@ -5,7 +5,7 @@ const listaTarefas = document.getElementById('lista-tarefas');
 
 // Criando a função que adiciona a tarefa
 function adicionarTarefa() {
-    const textoTarefa = inputTarefa.value.trim(); // .trim() remove espaços inúteis antes e depois
+    const textoTarefa = inputTarefa.value.trim(); 
 
     // Validação básica para não adicionar texto vazio
     if (textoTarefa === "") {
@@ -28,10 +28,10 @@ function adicionarTarefa() {
     checkbox.addEventListener('change', function() {
         if (checkbox.checked) {
             spanTexto.style.textDecoration = 'line-through';
-            spanTexto.style.color = '#888'; // Deixa o texto cinza
+            spanTexto.style.color = '#888'; 
         } else {
             spanTexto.style.textDecoration = 'none';
-            spanTexto.style.color = '#000'; // Volta ao texto normal
+            spanTexto.style.color = '#000'; 
         }
     });
 
